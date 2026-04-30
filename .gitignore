@@ -1,0 +1,11 @@
+# Local / OS
+.env
+.env.local
+*.log
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# PHP (if you add Composer later)
+/vendor/
